@@ -1,2 +1,3 @@
-# adaptive_ECG
-An electrocardiogram, or ECG, records electrical activity of the heart.
+# Adaptive ECG noise cancellation
+
+This project implements the causal least-mean-squares (LMS) reference-noise canceller motivated by [Thakor and Zhu (1991)](https://doi.org/10.1109/10.83591). The comparison uses normalized LMS (NLMS), following [Sayed (2008), Chapter 25](https://www.ee.iitm.ac.in/giri/pdfs/EE6110-2021/book3--Ali%20Sayed.pdf). All signals are synthetic. Arrhythmia detection and clinical validation are outside the project scope.
