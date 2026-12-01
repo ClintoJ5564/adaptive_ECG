@@ -1,0 +1,54 @@
+{
+  "config": {
+    "fs": 250,
+    "seconds": 12,
+    "taps": 8,
+    "epsilon": 0.01,
+    "nominal_energy": 5.62,
+    "development_seed": 42,
+    "validation_start": 100,
+    "test_start": 1000,
+    "bootstrap_seed": 2026,
+    "bootstrap_draws": 10000,
+    "relative_grid": [
+      0.005,
+      0.01,
+      0.02,
+      0.04,
+      0.08,
+      0.16
+    ],
+    "conditions": {
+      "stationary": [
+        1,
+        0
+      ],
+      "gain_2x": [
+        2,
+        0
+      ],
+      "gain_4x": [
+        4,
+        0
+      ],
+      "ecg_leakage": [
+        1,
+        2
+      ]
+    },
+    "validation_cases": 8,
+    "test_cases": 24,
+    "repeats": 3,
+    "output": "results/final"
+  },
+  "chosen_steps": {
+    "LMS": 0.0071174377224199285,
+    "NLMS": 0.16,
+    "Fixed-energy LMS": 0.028419182948490232
+  },
+  "python": "3.14.6",
+  "numpy": "2.4.6",
+  "matplotlib": "3.11.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel"
+}

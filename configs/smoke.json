@@ -1,0 +1,42 @@
+{
+  "fs": 250,
+  "seconds": 12,
+  "taps": 8,
+  "epsilon": 0.01,
+  "nominal_energy": 5.62,
+  "development_seed": 42,
+  "validation_start": 100,
+  "test_start": 1000,
+  "bootstrap_seed": 2026,
+  "bootstrap_draws": 10000,
+  "relative_grid": [
+    0.005,
+    0.01,
+    0.02,
+    0.04,
+    0.08,
+    0.16
+  ],
+  "conditions": {
+    "stationary": [
+      1,
+      0
+    ],
+    "gain_2x": [
+      2,
+      0
+    ],
+    "gain_4x": [
+      4,
+      0
+    ],
+    "ecg_leakage": [
+      1,
+      2
+    ]
+  },
+  "validation_cases": 1,
+  "test_cases": 2,
+  "repeats": 1,
+  "output": "results/smoke"
+}
