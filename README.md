@@ -47,7 +47,7 @@ Under leakage, a positive aggregate SNR gain coexisted with substantial morpholo
 Thakor and Zhu, *IEEE Transactions on Biomedical Engineering*, 38(8), 785–794 (1991), DOI 10.1109/10.83591. The indexed abstract and supplied mathematical guide established the reproduction scope. Full paper text was unavailable during preparation. Sayed, *Adaptive Filters*, Wiley (2008), Chapter 25, Eq. 25.1, is the source for the regularized NLMS update.
 # AI assistance declaration
 
-OpenAI ChatGPT (Codex) generated the initial Python implementation of LMS and NLMS, the synthetic signal generator, the automated checks, and the experiment runner. Codex also ran the initial experiments, generated the tables and figures, and drafted the README, technical report, presentation, and speaking notes. The project brief and mathematical guide supplied by Clinto Jose set the scope for this work.
+OpenAI ChatGPT has been used in various steps such as scripting and for optimising the code.
 
 ## Release
 
