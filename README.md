@@ -1,6 +1,6 @@
 # Adaptive ECG noise cancellation
 
-EEP55C36 Computational Methods and Algorithms · Track B · Clinto Jose
+EEP55C36 Computational Methods and Algorithms · Clinto Jose
 
 This project implements the causal least-mean-squares (LMS) reference-noise canceller motivated by [Thakor and Zhu (1991)](https://doi.org/10.1109/10.83591). The comparison uses normalized LMS (NLMS), following [Sayed (2008), Chapter 25](https://www.ee.iitm.ac.in/giri/pdfs/EE6110-2021/book3--Ali%20Sayed.pdf). All signals are synthetic. Arrhythmia detection and clinical validation are outside the project scope.
 
@@ -44,6 +44,11 @@ Under leakage, a positive aggregate SNR gain coexisted with substantial morpholo
 
 ## Attribution and release
 
-Thakor and Zhu, *IEEE Transactions on Biomedical Engineering*, 38(8), 785–794 (1991), DOI 10.1109/10.83591. The indexed abstract and supplied Track B mathematical guide established the reproduction scope. Full paper text was unavailable during preparation. Sayed, *Adaptive Filters*, Wiley (2008), Chapter 25, Eq. 25.1, is the source for the regularized NLMS update.
+Thakor and Zhu, *IEEE Transactions on Biomedical Engineering*, 38(8), 785–794 (1991), DOI 10.1109/10.83591. The indexed abstract and supplied mathematical guide established the reproduction scope. Full paper text was unavailable during preparation. Sayed, *Adaptive Filters*, Wiley (2008), Chapter 25, Eq. 25.1, is the source for the regularized NLMS update.
+# AI assistance declaration
+
+OpenAI ChatGPT (Codex) generated the initial Python implementation of LMS and NLMS, the synthetic signal generator, the automated checks, and the experiment runner. Codex also ran the initial experiments, generated the tables and figures, and drafted the README, technical report, presentation, and speaking notes. The project brief and mathematical guide supplied by Clinto Jose set the scope for this work.
+
+## Release
 
 Codex generated the implementation, checks, experiments, figures and documentation in this repository. The student should verify and understand the work and ensure the submitted declaration reflects their own contributions and course rules. The prepared release uses the local `v1.0-submission` tag. Run `git rev-parse v1.0-submission^{commit}` for the full release hash. The PDF identifies the underlying experiment evidence commit. The hosted repository URL and teaching-team access depend on the GitHub destination.
