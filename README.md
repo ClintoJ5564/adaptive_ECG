@@ -51,4 +51,4 @@ OpenAI ChatGPT has been used in various steps such as scripting and for optimisi
 
 ## Release
 
-Codex generated the implementation, checks, experiments, figures and documentation in this repository. The student should verify and understand the work and ensure the submitted declaration reflects their own contributions and course rules. The prepared release uses the local `v1.0-submission` tag. Run `git rev-parse v1.0-submission^{commit}` for the full release hash. The PDF identifies the underlying experiment evidence commit. The hosted repository URL and teaching-team access depend on the GitHub destination.
+The student should verify and understand the work and ensure the submitted declaration reflects their own contributions and course rules. The prepared release uses the local `v1.0-submission` tag. Run `git rev-parse v1.0-submission^{commit}` for the full release hash. The PDF identifies the underlying experiment evidence commit. The hosted repository URL and teaching-team access depend on the GitHub destination.
